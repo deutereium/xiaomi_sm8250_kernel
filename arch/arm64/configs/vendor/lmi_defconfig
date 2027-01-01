@@ -5381,7 +5381,7 @@ CONFIG_INCREMENTAL_FS=y
 #
 # Oplus port features
 #
-# CONFIG_OPLUS_PORT is not set
+CONFIG_OPLUS_PORT=y
 
 #
 # Caches
